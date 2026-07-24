@@ -1,10 +1,11 @@
 import '@/global.css';
 import { Link } from 'expo-router';
-import { Text, View } from "react-native";
+import { Text } from "react-native";
+import { SafeAreaView } from 'react-native-safe-area-context';
  
 export default function App() {
   return (
-    <View className="flex-1 items-center justify-center bg-white">
+    <SafeAreaView className="flex-1 items-center justify-center bg-[#1E1E1E]">
       <Text className="text-2xl font-bold text-red-500">
         Welcome to Nativewind!
       </Text>
@@ -16,6 +17,6 @@ export default function App() {
       }} className="mt-4 rounded bg-blue-500 px-4 py-2">
         Go to Subscription Details
       </Link>
-    </View>
+    </SafeAreaView>
   );
 }
