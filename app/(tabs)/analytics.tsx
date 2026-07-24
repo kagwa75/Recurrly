@@ -5,7 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context'
 const analytics = () => {
   return (
     <SafeAreaView className="flex-1 items-center justify-center bg-[#1E1E1E]">
-      <Text>analytics</Text>
+      <Text className="text-2xl font-bold text-red-500">analytics</Text>
     </SafeAreaView>
   )
 }

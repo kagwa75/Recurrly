@@ -18,15 +18,20 @@ const TabIcon = ({ focused,icon }: TabIconProps) => {
   };
 const TabLayout = () => {
   const insets = useSafeAreaInsets();
+  const tabBarBottomOffset = Math.max(insets.bottom, tabBar.horizontalInset);
+  const tabBarReservedBottom = tabBar.height + tabBarBottomOffset;
   
   return (
     <Tabs screenOptions={{
       tabBarActiveTintColor: 'red',
       headerShown: false,
       tabBarShowLabel: false,
+      sceneStyle: {
+        paddingBottom: tabBarReservedBottom,
+      },
       tabBarStyle: {
         position: 'absolute',
-        bottom: Math.max(insets.bottom, tabBar.horizontalInset),
+        bottom: tabBarBottomOffset,
         marginHorizontal: tabBar.horizontalInset,
         borderRadius: tabBar.radius,
         height: tabBar.height,
